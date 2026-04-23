@@ -1,0 +1,44 @@
+# GeneBench configuration example
+# Copy to config.yaml and fill in your values, or pass flags directly to run_benchmark.py.
+
+# ── Provider & model ────────────────────────────────────────────────────────
+# Supported providers: openrouter | github | openai | anthropic
+provider: openrouter
+
+# Model identifier (provider-specific)
+# OpenRouter examples : "anthropic/claude-3-5-sonnet", "openai/gpt-4o"
+# GitHub Models       : "gpt-4o", "Meta-Llama-3-70B-Instruct"
+# OpenAI              : "gpt-4o", "gpt-4-turbo"
+# Anthropic           : "claude-3-5-sonnet-20241022"
+model: anthropic/claude-3-5-sonnet
+
+# API key – leave blank to use the corresponding environment variable:
+#   openrouter  → OPENROUTER_API_KEY
+#   github      → GITHUB_TOKEN
+#   openai      → OPENAI_API_KEY
+#   anthropic   → ANTHROPIC_API_KEY
+api_key: ""
+
+# ── Problem selection ────────────────────────────────────────────────────────
+# Uncomment ONE of the following to restrict which problems are run.
+
+# Run specific IDs or ranges:
+# problems: "1-20"
+
+# Run a single category:
+# category: sequence_analysis   # choices: sequence_analysis | gene_expression |
+#                               #  variant_analysis | protein_analysis |
+#                               #  database_queries | tool_usage | literature
+
+# Filter by difficulty:
+# difficulty: easy   # choices: easy | medium | hard
+
+# ── Agent parameters ────────────────────────────────────────────────────────
+max_tokens: 4096
+temperature: 0.0
+timeout: 60
+
+# ── Output ──────────────────────────────────────────────────────────────────
+# Path for the JSON results file.
+# Defaults to results/results_<timestamp>.json when omitted.
+# output: results/my_run.json
