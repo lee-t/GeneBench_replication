@@ -78,7 +78,9 @@ class Scorer:
             exp_val = expected if isinstance(expected, str) else expected[0]
             exp_num = float(exp_val)
             tolerance = problem.get("scoring_rubric", {}).get("tolerance", 0.01)
-            return abs(agent_num - exp_num) <= abs(exp_num * tolerance + tolerance)
+            # Use relative tolerance when |expected| > 0, else fall back to absolute tolerance
+            allowed = abs(exp_num) * tolerance if exp_num != 0 else tolerance
+            return abs(agent_num - exp_num) <= allowed
         except (ValueError, AttributeError):
             return False
 
