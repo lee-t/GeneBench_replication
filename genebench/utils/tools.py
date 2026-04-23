@@ -17,7 +17,6 @@ _CODON_TABLE: Dict[str, str] = {
     "GCT": "A", "GCC": "A", "GCA": "A", "GCG": "A",
     "TAT": "Y", "TAC": "Y", "TAA": "*", "TAG": "*",
     "CAT": "H", "CAC": "H", "CAA": "Q", "CAG": "Q",
-    "CAT": "H", "CAC": "H", "CAA": "Q", "CAG": "Q",
     "AAT": "N", "AAC": "N", "AAA": "K", "AAG": "K",
     "GAT": "D", "GAC": "D", "GAA": "E", "GAG": "E",
     "TGT": "C", "TGC": "C", "TGA": "*", "TGG": "W",
