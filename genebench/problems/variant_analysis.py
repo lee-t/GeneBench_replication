@@ -151,7 +151,7 @@ PROBLEMS = [
         "subcategory": "gwas",
         "question": "In a Genome-Wide Association Study (GWAS), what is the conventional threshold for genome-wide statistical significance?",
         "context": None,
-        "expected_answer": ["5e-8", "5×10-8", "5×10^-8", "p < 5e-8"],
+        "expected_answer": ["5e-8", "5×10⁻⁸", "5×10^-8", "p < 5e-8"],
         "answer_type": "contains_any",
         "difficulty": "medium",
         "tools_allowed": [],
